@@ -3,48 +3,71 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Keyif Café</title>
-    <link rel="stylesheet" href="/CSS/main.css">
+    <meta name="author" content="Arsen Bekirov">
+    <meta name="description" content="Keyif Café ">
+    <meta name="keywords" content="café, coffee, tea, food, drinks, snacks, desserts">
+    <title>Keyif Café Menu</title>
+    <link rel="stylesheet" href="CSS/main.css">
 </head>
-<body>
+<body id="home">
     <header class="container">
         <span class="logo">Keyif Café</span>
         <nav>
             <ul>
-                <li class="active"><a href="/CSS/index.html">Home</a></li>
-                <li><a href="/CSS/menu.html">Menu</a></li>
-                <li><a href="/CSS/about.html">About Us</a></li>
-                <li><a href="/CSS/contact.html">Contact Us</a></li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
             </ul>
         </nav>
     </header>
-
+<main>
     <section class="menu-section">
         <div class="container">
+            <h1>Our Menu</h1>
             <div class="colums-centre">
                 <div class="coffee">
                 <div class="coffe-box">
-                    <img src="/images/coffee.webp" alt="coffee-photo">
+                    <img src="images/coffee.webp" alt="coffee-photo">
                 </div>
+                    
                     <h2>Coffee</h2>
                     <ul class="drinks">
-                        <li>Latte<span class="item-price">€3.50</span></li>
-                        <li>Cappuccino<span class="item-price">€4.50</span></li>
-                        <li>Americano<span class="item-price">€3.00</span></li>
-                        <li>Espresso<span class="item-price">€2.50</span></li>
+                        <li>Latte<span class="item-price">€3.50</span>
+                    <ul class="sub-drinks">
+                        <li>Vanilla syrup (€0.50)</li>
+                        <li>Caramel syrup(€0.50)</li>
+                    </ul>
+
+                        </li>
+                        <li>Cappuccino<span class="item-price">€4.50</span>
+                    <ul class="sub-drinks">
+                        <li>Marshmallow (€0.50)</li>
+                        <li>Caramel syrup(€0.50)</li>
+                    </ul>
+                        <li>Americano<span class="item-price">€3.00</span>
+                    <ul class="sub-drinks">
+                        <li>Vanilla syrup (€0.50)</li>
+                        <li>Milk (€0.50)</li>
+                    </ul>
+                        <li>Espresso<span class="item-price">€2.50</span>
                     </ul>
                 </div>
 
                 <div class="tea">
                     <div class="tea-box">
-                        <img src="/images/tea.webp" alt="tea-photo">
+                        <img src="images/tea.webp" alt="tea-photo">
                     </div>
                     <h2>Tea</h2>
                     <ol class="drinks-tea">
                         <li>Chai Latte<span class="item-price">€3.50</span></li>
                         <li>Gui Shan<span class="item-price">€4.50</span></li>
                         <li>Gao Wen<span class="item-price">€4.50</span></li>
-                        <li>English Black<span class="item-price">€2.00</span></li>
+                        <li>English Black<span class="item-price">€2.00</span>
+                         <ul class="sub-drinks">
+                        <li>Milk (€0.50)</li>
+                         </ul>
+                        </li>
                     </ol>
                 </div>
             </div>
@@ -57,14 +80,14 @@
             <table class="dessert-table">
                 <thead>
                     <tr>
-                        <th>Desert</th>
+                        <th>Dessert</th>
                         <th>Description</th>
                         <th>Price</th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
-                        <td>Cheescake</td>
+                        <td>Cheesecake</td>
                         <td>Classic creamy cheesecake with a buttery biscuit base</td>
                         <td>€5.50</td>
                     </tr>
@@ -84,25 +107,32 @@
                         <td>€5.20</td>
                     </tr>
                 </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3">Please inform staff of any allergies</td>
+                    </tr>
+                </tfoot>
             </table>
         </div>
     </section>
 
     <section class="dessert-section">
         <div class="container">
+            <h2>Dessert Gallery</h2>
             <div class="dessert-row">
                 <div class="dessert-box">
-                    <img src="/images/dessert.png" alt="photo-1 gallery">
+                    <img src="images/dessert.png" alt="photo-1 gallery">
                 </div>
                 <div class="dessert-box">
-                    <img src="/images/desert-2.webp" alt="photo-2 gallery">
+                    <img src="images/desert-2.webp" alt="photo-2 gallery">
                 </div>
                 <div class="dessert-box">
-                    <img src="/images/desert-3.webp" alt="photo-3 gallery">
+                    <img src="images/desert-3.webp" alt="photo-3 gallery">
                 </div>
             </div>
         </div>
     </section>
+</main>
 
     <footer>
         <div class="container">
@@ -110,24 +140,25 @@
                 <div class="social-media">
                     <h2>Social Media</h2>
                     <div class="social-apps">
-                        <p><a href="https://www.tiktok.com/" target="_blank"><img src="/images/Icons/tik-tok.svg" alt="Tik-Tok icon"> Tik-Tok</a></p>
-                        <p><a href="https://www.instagram.com/" target="_blank"><img src="/images/Icons/instagram.svg" alt="Instagram icon"> Instagram</a></p>
-                        <p><a href="https://www.facebook.com/" target="_blank"><img src="/images/Icons/Facebook.svg" alt="Facebook icon"> Facebook</a></p>
+                        <p><a href="https://www.tiktok.com/" target="_blank"><img src="images/Icons/tik-tok.svg" alt=""> Tik-Tok</a></p>
+                        <p><a href="https://www.instagram.com/" target="_blank"><img src="images/Icons/instagram.svg" alt=""> Instagram</a></p>
+                        <p><a href="https://www.facebook.com/" target="_blank"><img src="images/Icons/Facebook.svg" alt=""> Facebook</a></p>
                     </div>
                 </div>
 
                 <div class="address">
                     <h2>Address</h2>
                     <p>Kenmare Place</p>
-                    <p>Kilarnty,Co.Kerry</p>
+                    <p>Killarney, Co. Kerry</p>
                 </div>
 
                 <div class="opening-hours">
                     <h2>Opening Hours</h2>
-                    <p>Mon-Saturday<br>8:00am-22:00pm</p>
-                    <p>Sunday<br>12:00am-20:00pm</p>
+                    <p>Mon-Saturday<br>8:00-22:00</p>
+                    <p>Sunday<br>12:00-20:00</p>
                 </div>
             </div>
+             <p class="back-top"><a href="#home">Back to Top</a></p>
         </div>
     </footer>
 </body>
